@@ -78,7 +78,9 @@ are detected, also run the cloud branch → `cloud-iac.md` (passive; live cloud 
 
 **Stage 2 — Personalized test plan** → `scanners.md`
 Scanners for breadth + threat model for depth → prioritized `.security/test-plan.md`. OWASP/CWE
-**plus** business-logic + chained. Autonomous (no checkpoint).
+**plus** business-logic + chained. Web apps: seed the plan with every applicable row of
+`vibe-coded-20.md` (middleware bypass, `.git`, Supabase RLS, client prices, open DBs, SMS pumping,
+weak JWT, pre-hijacking, reset poisoning…) before the deep classes. Autonomous (no checkpoint).
 
 **Stage 3 — Breakthrough: prove it** → `exploit-playbook.md` (+ `appsec-classes.md`) + `sandbox.md`
 Identify → PoC → **execute in sandbox to confirm real** (kills false positives). Container-first →
@@ -87,6 +89,9 @@ For advanced/less-common classes (SSRF→cloud-metadata, request smuggling, CORS
 cache poisoning, prototype pollution, GraphQL, OAuth/OIDC/SAML, races, LLM/prompt-injection) → `appsec-classes.md`.
 > Runtime testing is the default. If you don't run the app, record *"Runtime skipped because
 > \<reason\>"* — "nothing looked exploitable" is NOT a valid reason. Unconfirmed = **Static-only**.
+> Every Static-only candidate gets a **refuter**: a fresh subagent that did not find it, told to
+> refute it (`vibe-coded-20.md`, last section). Only "stands" is reported as a finding;
+> "needs validation" is listed without a severity.
 
 **Stage 3b — Deployed-config verification** → `deployed-checks.md`
 If a deployed URL is in scope: verify live headers, leaked dev-only config, platform-injected
@@ -104,7 +109,8 @@ Medium+ surviving, ~5-round cap, or stall→escalate. Never commit; surface diff
 `modes.md` run modes (speed) · `toolbox.md` tool routing · `reuse-registry.md` capability detection ·
 `recon-external.md` Stage 0 · `recon.md` · `cloud-iac.md` cloud/container/K8s/IaC (passive) ·
 `scanners.md` (secrets history + rotation) · `exploit-playbook.md` (non-destructive PoCs + payloads) ·
-`appsec-classes.md` advanced classes · `sandbox.md` · `deployed-checks.md` ·
+`appsec-classes.md` advanced classes · `vibe-coded-20.md` (the 20 generated-app classes + refuter
+pass) · `sandbox.md` · `deployed-checks.md` ·
 `fix-loop.md` (verification discipline) · `fable-delegation.md` · `report-template.md`
 
 ## Output

@@ -259,3 +259,5 @@ recipes, sandbox, verification discipline, report spec), clone the fortify repo 
 Notably `modes.md` (QUICK/STANDARD/DEEP run modes + triage/parallelism/caching), `cloud-iac.md`
 (cloud/container/K8s/IaC, passive), and `appsec-classes.md` (SSRF->metadata, request smuggling, CORS,
 subdomain takeover, cache poisoning, prototype pollution, GraphQL, OAuth/OIDC/SAML, races, LLM).
+For any web app, seed the test plan with `vibe-coded-20.md` (the 20 classes generated apps get wrong
+first, VC01–VC20) and run its refuter pass on every static-only finding.

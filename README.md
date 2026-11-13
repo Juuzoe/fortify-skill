@@ -111,6 +111,7 @@ references/
   scanners.md         # scanner roster, secrets (history + rotation ladder)
   exploit-playbook.md # per-class non-destructive PoCs + payload sourcing
   appsec-classes.md   # advanced classes (SSRF metadata, smuggling, CORS, OAuth, GraphQL, LLM...)
+  vibe-coded-20.md    # the 20 classes generated apps get wrong first + the refuter pass
   sandbox.md          # spin-up, isolation, canary data, teardown
   deployed-checks.md  # passive live-deployment verification
   fix-loop.md         # verification discipline + patch/re-attack loop
@@ -126,3 +127,5 @@ codex/                # OpenAI Codex CLI port
 
 fortify composes with the `claude-security` plugin and open-source tools: semgrep, trivy, trufflehog,
 nuclei, subfinder, and the Kali toolset. It builds on ideas from Strix, PentAGI, and open·kritt.
+The refuter pass for static-only findings follows Cloudflare's security-audit skill; the
+vibe-coded 20 list follows murphmaxxing's "20 ways someone hacks your vibecoded app".
