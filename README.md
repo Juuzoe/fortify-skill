@@ -91,6 +91,7 @@ pipeline and safety contract as a self-contained slash command.
 
 ```bash
 git clone https://github.com/Juuzoe/fortify-skill.git
+mkdir -p ~/.codex/prompts
 cp fortify-skill/codex/prompts/fortify.md ~/.codex/prompts/fortify.md
 ```
 
